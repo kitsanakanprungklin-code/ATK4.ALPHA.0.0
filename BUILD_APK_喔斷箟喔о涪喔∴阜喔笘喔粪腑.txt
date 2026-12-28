@@ -1,0 +1,16 @@
+วิธีสร้าง APK ด้วยมือถือ Android อย่างเดียว
+
+1) ดาวน์โหลดและแตกไฟล์ Khlong4AndroidProject.zip ด้วยแอปจัดการไฟล์ เช่น Files หรือ ZArchiver
+2) เปิด https://github.com ใน Chrome แล้วสมัคร/เข้าสู่ระบบ
+3) สร้าง repository ใหม่ (New repository) ตั้งชื่อ Khlong4Village และเลือก Private หรือ Public
+4) อัปโหลดไฟล์และโฟลเดอร์ทั้งหมดที่อยู่ข้างในโฟลเดอร์ Khlong4AndroidProject ไปไว้ที่ระดับบนสุด (root) ของ repository โดยต้องเห็นโฟลเดอร์ app, .github และไฟล์ build.gradle, settings.gradle
+   - สำคัญ: ต้องอัปโหลดโฟลเดอร์ .github ด้วย เพราะมีคำสั่ง Build APK
+5) หลังอัปโหลดเสร็จ เปิดแท็บ Actions ใน repository
+6) เลือก workflow ชื่อ Build Android APK แล้วกด Run workflow (หรือรอให้การทำงานจาก push เสร็จ)
+7) รอจนงานขึ้นเครื่องหมายถูกสีเขียว แล้วเปิดรายการงานล่าสุด
+8) เลื่อนลงไปที่ Artifacts แล้วแตะ Khlong4Village-APK เพื่อดาวน์โหลด ZIP
+9) แตก ZIP ที่ดาวน์โหลด จะได้ app-debug.apk แตะไฟล์เพื่อติดตั้ง
+
+ถ้าติดตั้งไม่ได้ ให้เปิดการอนุญาตติดตั้งแอปจากแหล่งที่ Chrome/แอป Files ขออนุญาต แล้วลองอีกครั้ง
+
+หมายเหตุ: GitHub Actions สร้าง APK แบบ debug สำหรับทดสอบ/ติดตั้งส่วนตัว ไม่ใช่ไฟล์เผยแพร่บน Play Store
